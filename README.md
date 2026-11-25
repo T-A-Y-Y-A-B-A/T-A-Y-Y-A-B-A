@@ -15,3 +15,17 @@
 
 
 <hr>
+
+<!-- GitHub Stats -->
+<!-- <h2 align="center">📊 GitHub Stats 📊</h2> -->
+
+<div align="center">
+  <a href="https://github.com/T-A-Y-Y-A-B-A">
+    <img height=180 align="center" src="https://github-readme-stats-six-ebon-56.vercel.app/api?username=T-A-Y-Y-A-B-A&theme=radical&show_icons=true&bg_color=30,0e2a47,ffd700&title_color=fff&hide=stars&include_all_commits=false&border_radius=15" />
+  </a>
+
+  <a href="https://github.com/T-A-Y-Y-A-B-A">
+    <img height=180 align="center" src="https://github-readme-stats-six-ebon-56.vercel.app/api/top-langs?username=T-A-Y-Y-A-B-A&layout=compact&langs_count=8&card_width=320&theme=radical&show_icons=true&bg_color=30,0e2a47,ffd700&title_color=fff&border_radius=15" />
+  </a>
+</div>
+
