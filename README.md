@@ -81,11 +81,12 @@
       <p>
         <img src="https://img.shields.io/badge/Machine_Learning-0B1E3D?style=flat-square&logo=scikitlearn&logoColor=93C5FD" alt="Machine Learning" />
         <img src="https://img.shields.io/badge/Deep_Learning-1E3A8A?style=flat-square&logo=pytorch&logoColor=FFFFFF" alt="Deep Learning" />
-        <img src="https://img.shields.io/badge/LLMs-1D4ED8?style=flat-square&logo=huggingface&logoColor=FFFFFF" alt="LLMs" />
+        <img src="https://img.shields.io/badge/OpenAI-1D4ED8?style=flat-square&logo=openaigym&logoColor=FFFFFF" alt="OpenAI" />
+        <img src="https://img.shields.io/badge/LLMs-2563EB?style=flat-square&logo=huggingface&logoColor=FFFFFF" alt="LLMs" />
         <img src="https://img.shields.io/badge/LangChain-0B1E3D?style=flat-square&logo=langchain&logoColor=93C5FD" alt="LangChain" />
-        <img src="https://img.shields.io/badge/RAG-2563EB?style=flat-square&logo=qdrant&logoColor=FFFFFF" alt="RAG" />
+        <img src="https://img.shields.io/badge/RAG-1E3A8A?style=flat-square&logo=qdrant&logoColor=FFFFFF" alt="RAG" />
       </p>
-      <sub>Machine Learning · Deep Learning · LLMs · LangChain · RAG</sub>
+      <sub>Machine Learning · Deep Learning · OpenAI · LLMs · LangChain · RAG</sub>
     </td>
   </tr>
   <tr>
@@ -115,49 +116,80 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://talent-lens-t-a-y-y-a-b-as-projects.vercel.app/">
+        <img width="100%" src="./public/projects/talentlens.png" alt="TalentLens AI Recruitment &amp; ATS Platform Preview" />
+      </a>
+      <br /><br />
+      <img src="https://img.shields.io/badge/CATEGORY-FULL--STACK_AI_%C2%B7_ATS-1D4ED8?style=flat-square&labelColor=0B1E3D" alt="Category: Full-Stack AI ATS" />
       <h3>■ TalentLens — AI Recruitment &amp; ATS Platform</h3>
       <p>
-        Multi-tenant Applicant Tracking System using hybrid vector search (dense + BM25), cross-encoder reranking, deterministic natural-language candidate search, and Casbin RBAC.
+        Multi-tenant Applicant Tracking System using Qdrant hybrid vector search (dense + BM25), cross-encoder reranking, deterministic AI Copilot filters, and Casbin RBAC.
       </p>
       <p>
-        <code>FastAPI</code> · <code>Next.js</code> · <code>TypeScript</code> · <code>PostgreSQL</code> · <code>Qdrant</code> · <code>Celery</code> · <code>Docker</code>
+        <img src="https://img.shields.io/badge/FastAPI-0B1E3D?style=flat-square&logo=fastapi&logoColor=93C5FD" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Next.js-0B1E3D?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-0B1E3D?style=flat-square&logo=typescript&logoColor=93C5FD" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0B1E3D?style=flat-square&logo=postgresql&logoColor=93C5FD" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Qdrant-0B1E3D?style=flat-square&logo=qdrant&logoColor=93C5FD" alt="Qdrant" />
+        <img src="https://img.shields.io/badge/Celery-0B1E3D?style=flat-square&logo=celery&logoColor=93C5FD" alt="Celery" />
+        <img src="https://img.shields.io/badge/Docker-0B1E3D?style=flat-square&logo=docker&logoColor=93C5FD" alt="Docker" />
       </p>
       <p>
         <a href="https://github.com/T-A-Y-Y-A-B-A/TalentLens">
-          <img src="https://img.shields.io/badge/Repository-0B1E3D?style=flat-square&logo=github&logoColor=FFFFFF" alt="TalentLens Repository" />
+          <img src="https://img.shields.io/badge/GitHub_Repository-0B1E3D?style=flat-square&logo=github&logoColor=FFFFFF" alt="TalentLens Repository" />
         </a>
-        <a href="https://talent-lens-bice.vercel.app">
+        <a href="https://talent-lens-t-a-y-y-a-b-as-projects.vercel.app/">
           <img src="https://img.shields.io/badge/Live_Demo-1D4ED8?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="TalentLens Live Demo" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/T-A-Y-Y-A-B-A/Aerlink">
+        <img width="100%" src="./public/projects/aerlink.png" alt="Aerlink AI Airline Case Engine Preview" />
+      </a>
+      <br /><br />
+      <img src="https://img.shields.io/badge/CATEGORY-AGENTIC_AI_%C2%B7_SAFETY_ENGINE-1D4ED8?style=flat-square&labelColor=0B1E3D" alt="Category: Agentic AI Safety Engine" />
       <h3>■ Aerlink — AI Airline Case Engine</h3>
       <p>
-        AI-assisted airline disruption system separating structured LLM intent extraction from deterministic policy rules, risk-aware execution, prompt-injection protection, and human escalation.
+        AI-assisted airline disruption system separating structured LLM intent extraction from deterministic policy rules, prompt-injection protection, safe execution, and human escalation.
       </p>
       <p>
-        <code>Python</code> · <code>OpenAI API</code> · <code>Deterministic Guardrails</code> · <code>Case Workflows</code>
+        <img src="https://img.shields.io/badge/Python-0B1E3D?style=flat-square&logo=python&logoColor=93C5FD" alt="Python" />
+        <img src="https://img.shields.io/badge/OpenAI-0B1E3D?style=flat-square&logo=openaigym&logoColor=93C5FD" alt="OpenAI" />
+        <img src="https://img.shields.io/badge/Pydantic-0B1E3D?style=flat-square&logo=pydantic&logoColor=93C5FD" alt="Pydantic" />
+        <img src="https://img.shields.io/badge/JSON_Audit-0B1E3D?style=flat-square&logo=json&logoColor=93C5FD" alt="JSON Audit" />
+        <img src="https://img.shields.io/badge/Pytest-0B1E3D?style=flat-square&logo=pytest&logoColor=93C5FD" alt="Pytest" />
       </p>
       <p>
         <a href="https://github.com/T-A-Y-Y-A-B-A/Aerlink">
-          <img src="https://img.shields.io/badge/Repository-0B1E3D?style=flat-square&logo=github&logoColor=FFFFFF" alt="Aerlink Repository" />
+          <img src="https://img.shields.io/badge/GitHub_Repository-0B1E3D?style=flat-square&logo=github&logoColor=FFFFFF" alt="Aerlink Repository" />
         </a>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://career-verse-indol.vercel.app">
+        <img width="100%" src="./public/projects/careerverse.png" alt="CareerVerse AI Career &amp; Roadmap Platform Screenshot" />
+      </a>
+      <br /><br />
+      <img src="https://img.shields.io/badge/CATEGORY-FULL--STACK_AI_%C2%B7_RAG-1D4ED8?style=flat-square&labelColor=0B1E3D" alt="Category: Full-Stack AI RAG" />
       <h3>■ CareerVerse — AI Career &amp; Roadmap Platform</h3>
       <p>
-        Gamified career intelligence platform featuring an AI Career Twin, interactive RPG-style skill trees, personalized learning roadmaps, interview simulator, and resume analysis.
+        Gamified career intelligence platform featuring an AI Career Twin, interactive RPG skill trees, personalized learning roadmaps, interview simulator, and resume analysis.
       </p>
       <p>
-        <code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>PostgreSQL</code> · <code>RAG</code>
+        <img src="https://img.shields.io/badge/Next.js-0B1E3D?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+        <img src="https://img.shields.io/badge/React-0B1E3D?style=flat-square&logo=react&logoColor=93C5FD" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-0B1E3D?style=flat-square&logo=typescript&logoColor=93C5FD" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-0B1E3D?style=flat-square&logo=tailwindcss&logoColor=93C5FD" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Supabase-0B1E3D?style=flat-square&logo=supabase&logoColor=93C5FD" alt="Supabase" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0B1E3D?style=flat-square&logo=postgresql&logoColor=93C5FD" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/OpenAI-0B1E3D?style=flat-square&logo=openaigym&logoColor=93C5FD" alt="OpenAI" />
       </p>
       <p>
         <a href="https://github.com/T-A-Y-Y-A-B-A/CareerVerse">
-          <img src="https://img.shields.io/badge/Repository-0B1E3D?style=flat-square&logo=github&logoColor=FFFFFF" alt="CareerVerse Repository" />
+          <img src="https://img.shields.io/badge/GitHub_Repository-0B1E3D?style=flat-square&logo=github&logoColor=FFFFFF" alt="CareerVerse Repository" />
         </a>
         <a href="https://career-verse-indol.vercel.app">
           <img src="https://img.shields.io/badge/Live_Demo-1D4ED8?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="CareerVerse Live Demo" />
@@ -165,16 +197,26 @@
       </p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://glowsenseai-kappa.vercel.app">
+        <img width="100%" src="./public/projects/glowsense-ai.png" alt="GlowSense AI Dermatological Health Analysis Screenshot" />
+      </a>
+      <br /><br />
+      <img src="https://img.shields.io/badge/CATEGORY-COMPUTER_VISION_%C2%B7_HEALTHTECH-1D4ED8?style=flat-square&labelColor=0B1E3D" alt="Category: Computer Vision HealthTech" />
       <h3>■ GlowSense AI — Dermatological Health Analysis</h3>
       <p>
         Computer vision and LLM diagnostic application combining U-Net facial segmentation and MobileNetV2 feature classification with personalized skincare routine generation.
       </p>
       <p>
-        <code>TypeScript</code> · <code>Python</code> · <code>U-Net</code> · <code>MobileNetV2</code> · <code>LLM Integration</code> · <code>Docker</code>
+        <img src="https://img.shields.io/badge/TypeScript-0B1E3D?style=flat-square&logo=typescript&logoColor=93C5FD" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Next.js-0B1E3D?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+        <img src="https://img.shields.io/badge/Python-0B1E3D?style=flat-square&logo=python&logoColor=93C5FD" alt="Python" />
+        <img src="https://img.shields.io/badge/PyTorch-0B1E3D?style=flat-square&logo=pytorch&logoColor=93C5FD" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/OpenAI-0B1E3D?style=flat-square&logo=openaigym&logoColor=93C5FD" alt="OpenAI" />
+        <img src="https://img.shields.io/badge/Docker-0B1E3D?style=flat-square&logo=docker&logoColor=93C5FD" alt="Docker" />
       </p>
       <p>
         <a href="https://github.com/T-A-Y-Y-A-B-A/fyp">
-          <img src="https://img.shields.io/badge/Repository-0B1E3D?style=flat-square&logo=github&logoColor=FFFFFF" alt="GlowSense AI Repository" />
+          <img src="https://img.shields.io/badge/GitHub_Repository-0B1E3D?style=flat-square&logo=github&logoColor=FFFFFF" alt="GlowSense AI Repository" />
         </a>
         <a href="https://glowsenseai-kappa.vercel.app">
           <img src="https://img.shields.io/badge/Live_Demo-1D4ED8?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="GlowSense AI Live Demo" />
@@ -184,16 +226,25 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://marlow-admin.vercel.app">
+        <img width="100%" src="./public/projects/marlow-admin.png" alt="Marlow Admin 3D Subscription Analytics Screenshot" />
+      </a>
+      <br /><br />
+      <img src="https://img.shields.io/badge/CATEGORY-FULL--STACK_%C2%B7_3D_ANALYTICS-1D4ED8?style=flat-square&labelColor=0B1E3D" alt="Category: Full-Stack 3D Analytics" />
       <h3>■ Marlow Admin — 3D Subscription Analytics</h3>
       <p>
-        Full-stack subscription dashboard with custom charts, a WebGL 3D revenue skyline, a draggable global subscriber view, a ⌘K command bar, and interactive user management.
+        Full-stack subscription dashboard with custom sparkline charts, a WebGL 3D revenue skyline, a draggable global subscriber view, a ⌘K command bar, and user management.
       </p>
       <p>
-        <code>Next.js 16</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Tailwind CSS 4</code> · <code>Three.js</code>
+        <img src="https://img.shields.io/badge/Next.js_16-0B1E3D?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js 16" />
+        <img src="https://img.shields.io/badge/React_19-0B1E3D?style=flat-square&logo=react&logoColor=93C5FD" alt="React 19" />
+        <img src="https://img.shields.io/badge/TypeScript-0B1E3D?style=flat-square&logo=typescript&logoColor=93C5FD" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS_4-0B1E3D?style=flat-square&logo=tailwindcss&logoColor=93C5FD" alt="Tailwind CSS 4" />
+        <img src="https://img.shields.io/badge/Three.js-0B1E3D?style=flat-square&logo=threedotjs&logoColor=FFFFFF" alt="Three.js" />
       </p>
       <p>
         <a href="https://github.com/T-A-Y-Y-A-B-A/marlow-admin">
-          <img src="https://img.shields.io/badge/Repository-0B1E3D?style=flat-square&logo=github&logoColor=FFFFFF" alt="Marlow Admin Repository" />
+          <img src="https://img.shields.io/badge/GitHub_Repository-0B1E3D?style=flat-square&logo=github&logoColor=FFFFFF" alt="Marlow Admin Repository" />
         </a>
         <a href="https://marlow-admin.vercel.app">
           <img src="https://img.shields.io/badge/Live_Demo-1D4ED8?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Marlow Admin Live Demo" />
@@ -201,16 +252,23 @@
       </p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/T-A-Y-Y-A-B-A/Masked-Encoder-MAE-">
+        <img width="100%" src="./public/projects/masked-autoencoder.png" alt="Masked Autoencoder ViT Patch Reconstruction Output" />
+      </a>
+      <br /><br />
+      <img src="https://img.shields.io/badge/CATEGORY-DEEP_LEARNING_%C2%B7_SELF--SUPERVISED_VISION-1D4ED8?style=flat-square&labelColor=0B1E3D" alt="Category: Deep Learning Self-Supervised Vision" />
       <h3>■ Masked Autoencoder (MAE) — Self-Supervised Vision</h3>
       <p>
         PyTorch implementation of an asymmetric Vision Transformer (ViT) autoencoder that masks 75% of image patches to learn visual representations without labeled pre-training data.
       </p>
       <p>
-        <code>Python</code> · <code>PyTorch</code> · <code>Vision Transformers</code> · <code>Self-Supervised Learning</code>
+        <img src="https://img.shields.io/badge/Python-0B1E3D?style=flat-square&logo=python&logoColor=93C5FD" alt="Python" />
+        <img src="https://img.shields.io/badge/PyTorch-0B1E3D?style=flat-square&logo=pytorch&logoColor=93C5FD" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/Vision_Transformers-0B1E3D?style=flat-square&logo=huggingface&logoColor=93C5FD" alt="Vision Transformers" />
       </p>
       <p>
         <a href="https://github.com/T-A-Y-Y-A-B-A/Masked-Encoder-MAE-">
-          <img src="https://img.shields.io/badge/Repository-0B1E3D?style=flat-square&logo=github&logoColor=FFFFFF" alt="Masked Autoencoder Repository" />
+          <img src="https://img.shields.io/badge/GitHub_Repository-0B1E3D?style=flat-square&logo=github&logoColor=FFFFFF" alt="Masked Autoencoder Repository" />
         </a>
       </p>
     </td>
