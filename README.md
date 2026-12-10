@@ -229,23 +229,31 @@
 
 <div align="center">
   <a href="https://github.com/T-A-Y-Y-A-B-A">
-    <img height="175" src="https://github-readme-stats-six-ebon-56.vercel.app/api?username=T-A-Y-Y-A-B-A&show_icons=true&bg_color=0B1E3D&title_color=93C5FD&text_color=FFFFFF&icon_color=3B82F6&border_color=1E3A8A&border_radius=8" alt="Tayyaba Imtiaz GitHub Stats" />
+    <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=T-A-Y-Y-A-B-A&theme=prussian" alt="Tayyaba Imtiaz GitHub Profile Summary &amp; Contribution Activity" />
   </a>
-  &nbsp;
+
+  <br />
+
   <a href="https://github.com/T-A-Y-Y-A-B-A">
-    <img height="175" src="https://github-readme-stats-six-ebon-56.vercel.app/api/top-langs?username=T-A-Y-Y-A-B-A&layout=compact&langs_count=8&card_width=320&bg_color=0B1E3D&title_color=93C5FD&text_color=FFFFFF&border_color=1E3A8A&border_radius=8" alt="Most Used Languages" />
+    <img width="346" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=T-A-Y-Y-A-B-A&theme=prussian" alt="Top Languages by Repo" />
+  </a>
+  <a href="https://github.com/T-A-Y-Y-A-B-A">
+    <img width="346" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=T-A-Y-Y-A-B-A&theme=prussian" alt="Top Languages by Commit" />
+  </a>
+
+  <br />
+
+  <a href="https://github.com/T-A-Y-Y-A-B-A">
+    <img width="346" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=T-A-Y-Y-A-B-A&theme=prussian" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/T-A-Y-Y-A-B-A">
+    <img width="346" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=T-A-Y-Y-A-B-A&theme=prussian&utcOffset=5" alt="Commits by Hour (UTC +5.00)" />
   </a>
 
   <br /><br />
 
   <a href="https://github.com/T-A-Y-Y-A-B-A">
-    <img src="https://streak-stats.demolab.com?user=T-A-Y-Y-A-B-A&background=0B1E3D&border=1E3A8A&stroke=1E3A8A&ring=3B82F6&fire=93C5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=93C5FD&sideLabels=CBD5E1&dates=93C5FD&border_radius=8" alt="GitHub Contribution Streak" />
-  </a>
-
-  <br /><br />
-
-  <a href="https://github.com/T-A-Y-Y-A-B-A">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=T-A-Y-Y-A-B-A&theme=github_dark" alt="Contribution Activity Graph" />
+    <img src="https://streak-stats.demolab.com?user=T-A-Y-Y-A-B-A&background=172F45&border=2563EB&stroke=1E3A8A&ring=38A0FF&fire=BDDFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=BDDFFF&sideLabels=93C5FD&dates=93C5FD&border_radius=8" alt="GitHub Contribution Streak" />
   </a>
 
   <br />
