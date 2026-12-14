@@ -8,6 +8,9 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=21&duration=2800&pause=900&color=EC4899&center=true&vCenter=true&width=720&lines=Hi+there%2C+welcome+to+my+little+corner+%E2%99%A1;Full-Stack+Development+%C2%B7+AI+Engineering;Machine+Learning+%C2%B7+LLM+Applications+%C2%B7+RAG;Powered+by+coffee+%26+cat+naps+%E2%98%95" alt="Full-Stack Development, AI Engineering, Machine Learning, LLM Applications" />
   </a>
 
+  <!-- Coding Cat -->
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="260" alt="Cat typing on a laptop" />
+
 　　　　　／＞　 フ
 　　　　　| 　_　 _ l     meow~ thanks for stopping by!
 　 　　　／` ミ＿xノ
@@ -277,6 +280,34 @@
       <p>
         <a href="https://github.com/T-A-Y-Y-A-B-A/Masked-Encoder-MAE-">
           <img src="https://img.shields.io/badge/GitHub_Repository-9D174D?style=flat-square&logo=github&logoColor=FFFFFF" alt="Masked Autoencoder Repository" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://glimstack.vercel.app">
+        <img width="100%" src="https://raw.githubusercontent.com/thecallmeBilalAshiq/Glimstack/main/docs/assets/hero-light.svg" alt="Glimstack Website Tech Stack Scanner Preview" />
+      </a>
+      <br /><br />
+      <img src="https://img.shields.io/badge/CATEGORY-FULL--STACK_%C2%B7_CHROME_EXTENSION-EC4899?style=flat-square&labelColor=9D174D" alt="Category: Full-Stack Chrome Extension" />
+      <h3>🐱 Glimstack — See What Any Website Is Built With</h3>
+      <p>
+        Chrome extension and web scanner that detects 7,700+ technologies with versions and evidence, and grades any site A–F across a full A–Z report (security, performance, accessibility, privacy).
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-FCE7F3?style=flat-square&logo=nextdotjs&logoColor=DB2777" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-FCE7F3?style=flat-square&logo=typescript&logoColor=DB2777" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Node.js-FCE7F3?style=flat-square&logo=nodedotjs&logoColor=DB2777" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Chrome_MV3-FCE7F3?style=flat-square&logo=googlechrome&logoColor=DB2777" alt="Chrome Manifest V3" />
+        <img src="https://img.shields.io/badge/Vercel-FCE7F3?style=flat-square&logo=vercel&logoColor=DB2777" alt="Vercel" />
+      </p>
+      <p>
+        <a href="https://github.com/thecallmeBilalAshiq/Glimstack">
+          <img src="https://img.shields.io/badge/GitHub_Repository-9D174D?style=flat-square&logo=github&logoColor=FFFFFF" alt="Glimstack Repository" />
+        </a>
+        <a href="https://glimstack.vercel.app">
+          <img src="https://img.shields.io/badge/Live_Demo-EC4899?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Glimstack Live Demo" />
         </a>
       </p>
     </td>
