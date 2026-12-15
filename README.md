@@ -15,6 +15,7 @@
 
 </div>
 
+
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
 <img align="right" width="340" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" alt="Cat typing on a laptop" />
 
